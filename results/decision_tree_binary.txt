@@ -1,0 +1,25 @@
+|--- voiced_ratio <= 0.64
+|   |--- mfcc6_std <= 2.22
+|   |   |--- band_80_300 <= 0.16
+|   |   |   |--- class: Drank something
+|   |   |--- band_80_300 >  0.16
+|   |   |   |--- mfcc2_mean <= 1.46
+|   |   |   |   |--- class: Nothing
+|   |   |   |--- mfcc2_mean >  1.46
+|   |   |   |   |--- class: Drank something
+|   |--- mfcc6_std >  2.22
+|   |   |--- class: Drank something
+|--- voiced_ratio >  0.64
+|   |--- band_4000_8000 <= 0.01
+|   |   |--- mfcc9_mean <= -1.03
+|   |   |   |--- class: Nothing
+|   |   |--- mfcc9_mean >  -1.03
+|   |   |   |--- class: Drank something
+|   |--- band_4000_8000 >  0.01
+|   |   |--- mfcc12_std <= 0.81
+|   |   |   |--- flux_std <= 0.12
+|   |   |   |   |--- class: Nothing
+|   |   |   |--- flux_std >  0.12
+|   |   |   |   |--- class: Drank something
+|   |   |--- mfcc12_std >  0.81
+|   |   |   |--- class: Drank something

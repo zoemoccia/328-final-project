@@ -1,0 +1,8 @@
+                 precision    recall  f1-score   support
+
+        Nothing       1.00      0.50      0.67         6
+Drank something       0.86      1.00      0.93        19
+
+       accuracy                           0.88        25
+      macro avg       0.93      0.75      0.80        25
+   weighted avg       0.90      0.88      0.86        25

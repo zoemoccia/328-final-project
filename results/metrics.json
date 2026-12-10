@@ -1,0 +1,158 @@
+{
+  "6class": {
+    "results": {
+      "Baseline (majority class)": {
+        "cv_f1": 0.06270531400966183,
+        "acc": 0.24,
+        "bal_acc": 0.16666666666666666,
+        "f1": 0.06451612903225806,
+        "params": {}
+      },
+      "Decision tree": {
+        "cv_f1": 0.43743626743626746,
+        "acc": 0.4,
+        "bal_acc": 0.4698412698412698,
+        "f1": 0.4917378917378917,
+        "params": {
+          "criterion": "gini",
+          "max_depth": null,
+          "min_samples_leaf": 3
+        }
+      },
+      "Random forest": {
+        "cv_f1": 0.5950817700817701,
+        "acc": 0.76,
+        "bal_acc": 0.7999999999999999,
+        "f1": 0.7907407407407407,
+        "params": {
+          "max_depth": 6,
+          "max_features": "sqrt",
+          "min_samples_leaf": 1
+        }
+      }
+    },
+    "ablation": {
+      "Audio, no filtering": {
+        "cv": 0.6816141266141267,
+        "cv_sd": 0.11709219752011872,
+        "test": 0.7955040602099426
+      },
+      "Audio, filtered (main)": {
+        "cv": 0.6228470911804246,
+        "cv_sd": 0.09828524541703125,
+        "test": 0.7907407407407407
+      },
+      "Audio, filtered + accelerometer": {
+        "cv": 0.6404716888050221,
+        "cv_sd": 0.09303277462827655,
+        "test": 0.7370370370370369
+      },
+      "Accelerometer only": {
+        "cv": 0.3805237355237355,
+        "cv_sd": 0.11053269423326159,
+        "test": 0.4277777777777778
+      },
+      "Audio, filtered, speaker-normalised": {
+        "cv": 0.48769736436403105,
+        "cv_sd": 0.08297768567754553,
+        "test": 0.6704184704184705
+      }
+    },
+    "loso": {
+      "iPhone 15 (890c)": {
+        "acc": 0.14285714285714285,
+        "f1": 0.07407407407407407
+      },
+      "iPhone 16 (8ffa)": {
+        "acc": 0.175,
+        "f1": 0.1037037037037037
+      },
+      "iPhone 16 Pro (23ba)": {
+        "acc": 0.16326530612244897,
+        "f1": 0.05614035087719298
+      }
+    },
+    "split": {
+      "train": 99,
+      "test": 25
+    }
+  },
+  "binary": {
+    "results": {
+      "Baseline (majority class)": {
+        "cv_f1": 0.42770562770562764,
+        "acc": 0.76,
+        "bal_acc": 0.5,
+        "f1": 0.4318181818181818,
+        "params": {}
+      },
+      "Decision tree": {
+        "cv_f1": 0.7222641981262671,
+        "acc": 0.76,
+        "bal_acc": 0.6710526315789473,
+        "f1": 0.6710526315789473,
+        "params": {
+          "criterion": "gini",
+          "max_depth": 4,
+          "min_samples_leaf": 1
+        }
+      },
+      "Random forest": {
+        "cv_f1": 0.7183853512079319,
+        "acc": 0.88,
+        "bal_acc": 0.75,
+        "f1": 0.7967479674796748,
+        "params": {
+          "max_depth": null,
+          "max_features": 0.3,
+          "min_samples_leaf": 3
+        }
+      }
+    },
+    "ablation": {
+      "Audio, no filtering": {
+        "cv": 0.6057211504673554,
+        "cv_sd": 0.1143422196901734,
+        "test": 0.875
+      },
+      "Audio, filtered (main)": {
+        "cv": 0.5636588107057746,
+        "cv_sd": 0.15266173172626585,
+        "test": 0.7023809523809523
+      },
+      "Audio, filtered + accelerometer": {
+        "cv": 0.5719731367620362,
+        "cv_sd": 0.12582250416840265,
+        "test": 0.7023809523809523
+      },
+      "Accelerometer only": {
+        "cv": 0.6513397817944263,
+        "cv_sd": 0.11157752892670547,
+        "test": 0.7086247086247086
+      },
+      "Audio, filtered, speaker-normalised": {
+        "cv": 0.5460508445802563,
+        "cv_sd": 0.12379093420355472,
+        "test": 0.584717607973422
+      }
+    },
+    "loso": {
+      "iPhone 15 (890c)": {
+        "acc": 0.7142857142857143,
+        "f1": 0.4166666666666667
+      },
+      "iPhone 16 (8ffa)": {
+        "acc": 0.85,
+        "f1": 0.4594594594594595
+      },
+      "iPhone 16 Pro (23ba)": {
+        "acc": 0.673469387755102,
+        "f1": 0.4024390243902439
+      }
+    },
+    "split": {
+      "train": 99,
+      "test": 25
+    }
+  }
+}

@@ -1,0 +1,61 @@
+|--- flatness_std <= 0.01
+|   |--- mfcc5_mean <= -2.62
+|   |   |--- class: Carbonated
+|   |--- mfcc5_mean >  -2.62
+|   |   |--- class: Milky+cold
+|--- flatness_std >  0.01
+|   |--- band_300_1000 <= 0.79
+|   |   |--- band_2000_4000 <= 0.03
+|   |   |   |--- f0_std_st <= 5.81
+|   |   |   |   |--- class: Milky+cold
+|   |   |   |--- f0_std_st >  5.81
+|   |   |   |   |--- speech_span_s <= 6.76
+|   |   |   |   |   |--- mfcc10_std <= 1.15
+|   |   |   |   |   |   |--- class: Milky+cold
+|   |   |   |   |   |--- mfcc10_std >  1.15
+|   |   |   |   |   |   |--- class: Clear+cold
+|   |   |   |   |--- speech_span_s >  6.76
+|   |   |   |   |   |--- mfcc4_std <= 2.50
+|   |   |   |   |   |   |--- hnr_mean <= 11.68
+|   |   |   |   |   |   |   |--- mfcc10_std <= 1.15
+|   |   |   |   |   |   |   |   |--- class: Nothing
+|   |   |   |   |   |   |   |--- mfcc10_std >  1.15
+|   |   |   |   |   |   |   |   |--- class: Clear+hot
+|   |   |   |   |   |   |--- hnr_mean >  11.68
+|   |   |   |   |   |   |   |--- class: Clear+cold
+|   |   |   |   |   |--- mfcc4_std >  2.50
+|   |   |   |   |   |   |--- spectral_tilt_db_oct <= -5.78
+|   |   |   |   |   |   |   |--- class: Clear+cold
+|   |   |   |   |   |   |--- spectral_tilt_db_oct >  -5.78
+|   |   |   |   |   |   |   |--- class: Nothing
+|   |   |--- band_2000_4000 >  0.03
+|   |   |   |--- hnr_mean <= 9.61
+|   |   |   |   |--- mfcc9_mean <= -1.25
+|   |   |   |   |   |--- class: Clear+cold
+|   |   |   |   |--- mfcc9_mean >  -1.25
+|   |   |   |   |   |--- class: Nothing
+|   |   |   |--- hnr_mean >  9.61
+|   |   |   |   |--- crest_factor <= 8.96
+|   |   |   |   |   |--- mfcc8_std <= 1.57
+|   |   |   |   |   |   |--- class: Milky+cold
+|   |   |   |   |   |--- mfcc8_std >  1.57
+|   |   |   |   |   |   |--- mfcc2_std <= 5.66
+|   |   |   |   |   |   |   |--- class: Milky+hot
+|   |   |   |   |   |   |--- mfcc2_std >  5.66
+|   |   |   |   |   |   |   |--- class: Milky+hot
+|   |   |   |   |--- crest_factor >  8.96
+|   |   |   |   |   |--- mfcc9_mean <= -0.78
+|   |   |   |   |   |   |--- mfcc1_std <= 8.18
+|   |   |   |   |   |   |   |--- class: Milky+cold
+|   |   |   |   |   |   |--- mfcc1_std >  8.18
+|   |   |   |   |   |   |   |--- class: Milky+cold
+|   |   |   |   |   |--- mfcc9_mean >  -0.78
+|   |   |   |   |   |   |--- class: Milky+hot
+|   |--- band_300_1000 >  0.79
+|   |   |--- mfcc7_std <= 2.07
+|   |   |   |--- band_2000_4000 <= 0.02
+|   |   |   |   |--- class: Clear+hot
+|   |   |   |--- band_2000_4000 >  0.02
+|   |   |   |   |--- class: Clear+hot
+|   |   |--- mfcc7_std >  2.07
+|   |   |   |--- class: Clear+hot
